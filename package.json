@@ -1,0 +1,21 @@
+{
+  "name": "techgear-redux",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+ "scripts": {
+  "start": "vite --host 127.0.0.1 --port 3000",
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+},
+  "devDependencies": {
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "@redux-devtools/extension": "^4.0.0",
+    "react-redux": "^9.2.0",
+    "redux": "^5.0.1",
+    "redux-logger": "^3.0.6"
+  }
+}
